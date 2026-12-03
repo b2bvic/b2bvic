@@ -1,6 +1,6 @@
 # Victor Valentine Romo
 
-Search since 2013. I work on two halves of the same problem: getting businesses cited by AI search, and building owned, human-gated AI systems you can inspect and move. Founder of [Scale With Search](https://scalewithsearch.com).
+Forward-deployed AI & search systems engineer. Retrieval and search infrastructure since 2013. I build deterministic automations, owned plain-text memory pipelines, and AI citation systems, and publish open-source tools for safer agent execution. Founder of [Scale With Search](https://scalewithsearch.com).
 
 [victorvalentineromo.com](https://victorvalentineromo.com) · [Scale With Search](https://scalewithsearch.com) · [Substack](https://substack.com/@b2bvic) · [X (@b2bvic)](https://x.com/b2bvic)
 
