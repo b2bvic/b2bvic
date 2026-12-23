@@ -1,6 +1,6 @@
 # Victor Valentine Romo
 
-AI Engineer at [Stryker Digital](https://stryker-digital.com/) and founder of [Scale With Search](https://scalewithsearch.com). Retrieval and search infrastructure since 2013. I build deterministic automations alongside owned plain-text memory pipelines and AI citation systems, and publish open-source tools for safer agent execution.
+AI / SEO Engineer at [Stryker Digital](https://stryker-digital.com/) and founder of [Scale With Search](https://scalewithsearch.com). Retrieval and search infrastructure since 2013. I build deterministic automations alongside owned plain-text memory pipelines and AI citation systems, and publish open-source tools for safer agent execution.
 
 [victorvalentineromo.com](https://victorvalentineromo.com) · [LinkedIn](https://www.linkedin.com/in/b2bvic/) · [Scale With Search](https://scalewithsearch.com) · [Substack](https://substack.com/@b2bvic) · [X (@b2bvic)](https://x.com/b2bvic)
 
@@ -8,7 +8,7 @@ AI Engineer at [Stryker Digital](https://stryker-digital.com/) and founder of [S
 
 | Dates | Role | Organization | Scope |
 | --- | --- | --- | --- |
-| Dec 2026 to Present | AI Engineer | [Stryker Digital](https://stryker-digital.com/) | Autonomous SEO and AI search workflows, automated technical site audits, and agent verification tooling for home-service businesses. |
+| Dec 2026 to Present | AI / SEO Engineer | [Stryker Digital](https://stryker-digital.com/) | Autonomous SEO and AI search workflows, automated technical site audits, and agent verification tooling for home-service businesses. |
 | Mar 2025 to Present | Founder & AI Systems Engineer | [Scale With Search](https://scalewithsearch.com) | Solo SEO and AI search engineering practice: technical architecture, structured entity graphs, full-stack site builds on Cloudflare Pages, and open-source agent tools. |
 | Nov 2025 to Dec 2026 | Lead Systems & Automation Engineer | [The Jim Allen Group](https://www.jimallen.com/) (Coldwell Banker Howard Perry and Walston) | Owned the brokerage's CRM and automation stack: territory lead routing with claim and fallback logic, speed-to-lead escalation, long-horizon nurture programs, vendor audits, closed-unit ledger reconciliation, and AI tooling governance. |
 | Mar 2020 to Mar 2025 | COO & Co-Founder | FOUND | Agency operations, client acquisition, technical SEO delivery, and operating procedures across 20+ industries. |
